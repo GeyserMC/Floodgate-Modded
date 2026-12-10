@@ -4,7 +4,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly("org.checkerframework:checker-qual:3.19.0")
+    compileOnly("org.checkerframework:checker-qual:4.5.0")
 }
 
 indra {

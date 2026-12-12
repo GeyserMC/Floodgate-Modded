@@ -12,7 +12,7 @@ config = "floodgate.mixins.json"
 [[dependencies.floodgate]]
 modId="neoforge"
 type="required"
-versionRange="[26.4.0.4-beta,)"
+versionRange="[26.4.0.0-beta,)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.floodgate]]

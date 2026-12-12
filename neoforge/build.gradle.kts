@@ -6,7 +6,7 @@ architectury {
 provided("com.google.guava", "failureaccess")
 
 // Used to extend runtime/compile classpaths
-val common: Configuration by configurations.creating
+val common = configurations.create("common")
 // Needed to read mixin config in the runServer task, and for the architectury transformer
 // (e.g. the @ExpectPlatform annotation)
 val developmentNeoForge: Configuration = configurations.getByName("developmentNeoForge")

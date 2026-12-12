@@ -12,7 +12,6 @@ dependencies {
     api(libs.guice)
 
     compileOnly(libs.mixin)
-    compileOnly(libs.asm)
     compileOnly(libs.geyser.mod) { isTransitive = false }
     compileOnly(libs.geyser.core) { isTransitive = false }
 

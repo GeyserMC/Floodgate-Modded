@@ -42,7 +42,6 @@ dependencies {
     // include(libs.cloud.neoforge)
 
     implementation(libs.minicloudmodded)
-    include(libs.minicloudmodded)
 }
 
 tasks {

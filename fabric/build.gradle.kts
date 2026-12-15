@@ -35,7 +35,6 @@ dependencies {
     // include(libs.cloud.fabric)
 
     implementation(libs.minicloudmodded)
-    include(libs.minicloudmodded)
 }
 
 tasks {

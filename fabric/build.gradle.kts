@@ -31,8 +31,11 @@ dependencies {
     implementation(libs.floodgate.core)
     implementation(libs.guice)
 
-    implementation(libs.cloud.fabric)
-    include(libs.cloud.fabric)
+    // implementation(libs.cloud.fabric)
+    // include(libs.cloud.fabric)
+
+    implementation(libs.minicloudmodded)
+    include(libs.minicloudmodded)
 }
 
 tasks {

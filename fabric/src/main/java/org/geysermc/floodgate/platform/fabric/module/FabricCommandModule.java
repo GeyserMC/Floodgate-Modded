@@ -20,8 +20,7 @@ public final class FabricCommandModule extends CommandModule {
     public CommandManager<UserAudience> commandManager(CommandUtil commandUtil) {
         CommandManager<UserAudience> commandManager = new FabricMCMCommandManager<>(
                 ExecutionCoordinator.simpleCoordinator(),
-                new FloodgateSenderMapper<>(commandUtil),
-            (source, permission) -> source.hasPermission(permission.permissionString())
+                new FloodgateSenderMapper<>(commandUtil)
         );
         commandManager.registerCommandPreProcessor(new FloodgateCommandPreprocessor<>(commandUtil));
         ((ModCommandUtil) commandUtil).setCommandManager(commandManager);

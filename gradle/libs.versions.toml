@@ -8,8 +8,8 @@ architectury-loom = "1.17-SNAPSHOT"
 minecraft-version = "26.4"
 minotaur = "2.10.0"
 guice = "7.0.0"
-cloud = "2.1.0"
-mini-cloud-minecraft-modded = "1.0.0-SNAPSHOT"
+# cloud = "2.1.0"
+mini-cloud-minecraft-modded = "1.0.2-SNAPSHOT"
 lombok = "9.8.3"
 bstats = "3.0.2"
 configutils = "1.0-SNAPSHOT"
@@ -37,9 +37,10 @@ architectury-loom = { group = "dev.architectury.loom-no-remap", name = "dev.arch
 guice = { group = "com.google.inject", name = "guice", version.ref = "guice" }
 bstats = { group = "org.bstats", name = "bstats-base", version.ref = "bstats" }
 configutils = { group = "org.geysermc.configutils", name = "configutils", version.ref = "configutils" }
-cloud-fabric = { group = "org.incendo", name = "cloud-fabric", version.ref = "cloud" }
-cloud-neoforge = { group = "org.incendo", name = "cloud-neoforge", version.ref = "cloud" }
-mini-cloud-minecraft-modded = { group = "org.geysermc.minicloudmodded", name = "minicloudmodded-common", version.ref = "mini-cloud-minecraft-modded" }
+# cloud-fabric = { group = "org.incendo", name = "cloud-fabric", version.ref = "cloud" }
+# cloud-neoforge = { group = "org.incendo", name = "cloud-neoforge", version.ref = "cloud" }
+mini-cloud-fabric = { group = "org.geysermc.minicloudmodded", name = "fabric", version.ref = "mini-cloud-minecraft-modded" }
+mini-cloud-neoforge = { group = "org.geysermc.minicloudmodded", name = "neoforge", version.ref = "mini-cloud-minecraft-modded" }
 minotaur = { group = "com.modrinth.minotaur", name = "Minotaur", version.ref = "minotaur" }
 mixin = { group = "org.spongepowered", name = "mixin", version.ref = "mixin" }
 minecraft = { group = "com.mojang", name = "minecraft", version.ref = "minecraft-version" }

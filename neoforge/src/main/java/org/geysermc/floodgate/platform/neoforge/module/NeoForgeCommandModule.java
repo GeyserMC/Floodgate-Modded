@@ -9,7 +9,7 @@ import org.geysermc.floodgate.core.player.FloodgateCommandPreprocessor;
 import org.geysermc.floodgate.core.player.UserAudience;
 import org.geysermc.floodgate.core.player.audience.FloodgateSenderMapper;
 import org.geysermc.floodgate.mod.util.ModCommandUtil;
-import org.geysermc.mcm.MiniCloudModded;
+import org.geysermc.mcm.neoforge.NeoForgeMCMCommandManager;
 import org.incendo.cloud.CommandManager;
 import org.incendo.cloud.execution.ExecutionCoordinator;
 
@@ -18,7 +18,7 @@ public class NeoForgeCommandModule extends CommandModule {
     @Singleton
     @SneakyThrows
     public CommandManager<UserAudience> commandManager(CommandUtil commandUtil) {
-        CommandManager<UserAudience> commandManager = MiniCloudModded.register(
+        CommandManager<UserAudience> commandManager = new NeoForgeMCMCommandManager<>(
                 ExecutionCoordinator.simpleCoordinator(),
                 new FloodgateSenderMapper<>(commandUtil),
             (source, permission) -> source.hasPermission(permission.permissionString())

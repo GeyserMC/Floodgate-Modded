@@ -113,7 +113,7 @@ public final class ModDataHandler extends CommonDataHandler {
             if (player.isLinked() && player.getCorrectUniqueId().version() == 4) {
                 verifyLinkedPlayerAsync(packetListener, gameProfile);
             } else {
-                packetListener.startClientVerification(gameProfile);
+                packetListener.startOfflineClientVerification(gameProfile);
             }
 
             ctx.pipeline().remove(this);
@@ -140,7 +140,7 @@ public final class ModDataHandler extends CommonDataHandler {
                 } catch (Exception e) {
                     LOGGER.error("Unable to get Bedrock linked player textures for " + effectiveProfile.name(), e);
                 }
-                packetListener.startClientVerification(effectiveProfile);
+                packetListener.startOfflineClientVerification(effectiveProfile);
             }
         };
         texturesThread.setUncaughtExceptionHandler(new DefaultUncaughtExceptionHandler(LOGGER));

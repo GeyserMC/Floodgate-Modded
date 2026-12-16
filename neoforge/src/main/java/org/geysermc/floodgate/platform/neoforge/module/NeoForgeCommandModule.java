@@ -9,16 +9,16 @@ import org.geysermc.floodgate.core.player.FloodgateCommandPreprocessor;
 import org.geysermc.floodgate.core.player.UserAudience;
 import org.geysermc.floodgate.core.player.audience.FloodgateSenderMapper;
 import org.geysermc.floodgate.mod.util.ModCommandUtil;
+import org.geysermc.mcm.neoforge.NeoForgeMCMCommandManager;
 import org.incendo.cloud.CommandManager;
 import org.incendo.cloud.execution.ExecutionCoordinator;
-import org.incendo.cloud.neoforge.NeoForgeServerCommandManager;
 
 public class NeoForgeCommandModule extends CommandModule {
     @Provides
     @Singleton
     @SneakyThrows
     public CommandManager<UserAudience> commandManager(CommandUtil commandUtil) {
-        CommandManager<UserAudience> commandManager = new NeoForgeServerCommandManager<>(
+        CommandManager<UserAudience> commandManager = new NeoForgeMCMCommandManager<>(
                 ExecutionCoordinator.simpleCoordinator(),
                 new FloodgateSenderMapper<>(commandUtil)
         );

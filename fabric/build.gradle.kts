@@ -4,7 +4,7 @@ architectury {
 }
 
 // Used to extend runtime/compile classpaths
-val common: Configuration by configurations.creating
+val common = configurations.create("common")
 // Needed to read mixin config in the runServer task, and for the architectury transformer
 // (e.g. the @ExpectPlatform annotation)
 val developmentFabric: Configuration = configurations.getByName("developmentFabric")
@@ -31,8 +31,11 @@ dependencies {
     implementation(libs.floodgate.core)
     implementation(libs.guice)
 
-    implementation(libs.cloud.fabric)
-    include(libs.cloud.fabric)
+    // implementation(libs.cloud.fabric)
+    // include(libs.cloud.fabric)
+
+    implementation(libs.mini.cloud.fabric)
+    include(libs.mini.cloud.fabric)
 }
 
 tasks {

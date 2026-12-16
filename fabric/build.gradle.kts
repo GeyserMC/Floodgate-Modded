@@ -31,10 +31,11 @@ dependencies {
     implementation(libs.floodgate.core)
     implementation(libs.guice)
 
-    // implementation(libs.cloud.fabric)
-    // include(libs.cloud.fabric)
+    implementation(libs.cloud.fabric)
+    include(libs.cloud.fabric)
 
-    implementation(libs.minicloudmodded)
+    implementation(libs.mini.cloud.minecraft.modded)
+    include(libs.mini.cloud.minecraft.modded)
 }
 
 tasks {

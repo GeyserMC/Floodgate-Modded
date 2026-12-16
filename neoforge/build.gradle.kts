@@ -38,11 +38,11 @@ dependencies {
     implementation(libs.floodgate.core)
     implementation(libs.guice)
 
-    // implementation(libs.cloud.neoforge)
-    // include(libs.cloud.neoforge)
+    implementation(libs.cloud.neoforge)
+    include(libs.cloud.neoforge)
 
-    implementation(libs.minicloudmodded)
-    include(libs.minicloudmodded)
+    implementation(libs.mini.cloud.minecraft.modded)
+    include(libs.mini.cloud.minecraft.modded)
 }
 
 tasks {

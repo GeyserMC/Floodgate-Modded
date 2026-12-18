@@ -21,7 +21,7 @@ fabric-loader = "0.20.1"
 fabric-api = "0.170.0+26.4.1"
 
 # neoforge
-neoforge-version = "26.4.1.0-beta"
+neoforge-version = "26.4.1.1-beta"
 
 [libraries]
 floodgate-core = { group = "org.geysermc.floodgate", name = "core", version.ref = "floodgate" }

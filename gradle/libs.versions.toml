@@ -1,11 +1,11 @@
 [versions]
-geyser = "2.12.2-SNAPSHOT"
+geyser = "preview-feature-26.4-SNAPSHOT"
 blossom = "2.2.0"
 indra = "4.1.0"
 shadow = "9.6.1"
 architectury-plugin = "3.5-SNAPSHOT"
 architectury-loom = "1.17-SNAPSHOT"
-minecraft-version = "26.4"
+minecraft-version = "26.4.1"
 minotaur = "2.10.0"
 guice = "7.0.0"
 # cloud = "2.1.0"
@@ -18,10 +18,10 @@ floodgate = "core-repackage-2.2.5-SNAPSHOT"
 
 # fabric
 fabric-loader = "0.20.1"
-fabric-api = "0.169.4+26.4"
+fabric-api = "0.170.0+26.4.1"
 
 # neoforge
-neoforge-version = "26.4.0.34-beta"
+neoforge-version = "26.4.1.1-beta"
 
 [libraries]
 floodgate-core = { group = "org.geysermc.floodgate", name = "core", version.ref = "floodgate" }
